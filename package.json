@@ -1,6 +1,6 @@
 {
   "name": "@ploutosservices/dakhila",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "license": "Apache-2.0",
   "description": "A school roster API: families, classes, enrollment, evaluations and the school calendar, started by a host over ports.",
   "type": "module",
@@ -35,20 +35,20 @@
     "check-addresses": "tsx scripts/check-addresses.ts"
   },
   "dependencies": {
-    "drizzle-orm": "^0.45.3",
-    "google-auth-library": "^11.1.0",
-    "googleapis": "^181.0.0",
-    "jose": "^6.2.12",
-    "pg": "^8.23.0",
+    "drizzle-orm": "^0.45.4",
+    "google-auth-library": "^11.3.4",
+    "googleapis": "^191.0.0",
+    "jose": "^6.2.19",
+    "pg": "^8.23.1",
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
-    "@types/node": "^25.9.8",
+    "@types/node": "^25.9.12",
     "@types/pg": "^8.23.1",
     "@types/qrcode": "^1.5.6",
     "esbuild": "^0.28.2",
     "tsx": "^4.23.15",
     "typescript": "7.0.2",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.2"
   }
 }
